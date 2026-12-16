@@ -1,6 +1,6 @@
-# Smartest Media × Wallan Holding
+# Smartest Media × Almajdouie Motors
 
-Interactive presentation that shows Smartest Media's automotive work in Saudi Arabia, prepared for Wallan Holding (Hyundai, Genesis, Geely, Renault, Zeekr, Lotus, Kenworth).
+Interactive presentation that shows Smartest Media's automotive work in Saudi Arabia, prepared for Almajdouie Motors (Hyundai, Genesis, Changan, Peugeot, Citroën, Deepal, Chery Commercial Vehicles).
 
 ## What's inside
 
@@ -25,7 +25,7 @@ Then go to http://localhost:8000. Opening the file directly may block the videos
 
 1. Connect this repo in Claude Code, or upload the files in a Claude chat.
 2. Ask Claude: "Publish this folder as an artifact, keeping all files and the design."
-3. Ask for changes in plain words, for example "replace the Hyundai lead campaign visual" or "add a slide for Geely".
+3. Ask for changes in plain words, for example "replace the Hyundai lead campaign visual" or "add a slide for Changan".
 
 ## Controls
 
